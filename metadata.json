@@ -1,0 +1,6 @@
+{
+  "name": "Atlas — Inteligencia Artificial Local",
+  "description": "Inteligencia artificial construida desde cero con red neuronal MLP entrenable, motor matemático exacto, reloj en tiempo real y memoria persistente en SQLite sin APIs externas.",
+  "requestFramePermissions": ["camera", "microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
